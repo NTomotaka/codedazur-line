@@ -41,10 +41,10 @@
  .ipanel h2{font-size:15px;margin:0 0 8px;color:#5B331E}
 </style></head><body>
  <h1>🍰 コートダジュール ダッシュボード</h1>
- <div class="ts">最終更新: 2026-12-07 23:39 JST ／ 管理者専用</div>
+ <div class="ts">最終更新: 2026-12-08 00:09 JST ／ 管理者専用</div>
  <a class="detail-link" href="https://cdz-dashboard.wellcon.biz" target="_blank">📊 詳細ダッシュボードを開く →</a>
  <div class="kpis">
-   <div class="kpi"><div class="v">327万円</div><div class="l">本日予測売上</div></div>
+   <div class="kpi"><div class="v">300万円</div><div class="l">本日予測売上</div></div>
    <div class="kpi"><div class="v">約79,865円</div><div class="l">廃棄/店舗日</div></div>
    <div class="kpi"><div class="v">0%</div><div class="l">記録達成率</div></div>
  </div>
@@ -58,21 +58,21 @@
    <p class="note warn">⏳ 昨日未記録: 本店 / つくばイオン / メゾン</p>
  </details>
  <details><summary>📋 今日の生産・配送プラン（詳細）</summary><pre>☀️ おはようございます！
-📅 2026-12-07（月） / 天気: 雨 (11-13℃)
+📅 2026-12-08（火） / 天気: 雨 (11-19℃)
 
-📊 予測売上（3店舗合計 327万円）
-  本店      128万円 ━━━━━━━━━━━━
-  つくばイオン 65.8万円 ━━━━━━
-  メゾン     134万円 ━━━━━━━━━━━━━
+📊 予測売上（3店舗合計 300万円）
+  本店      125万円 ━━━━━━━━━━━━
+  つくばイオン 65.7万円 ━━━━━━
+  メゾン     109万円 ━━━━━━━━━━
 
 🍰 必要生産数（カテゴリ別） 📂 前日繰越データなし（必要数を全量計上）
-  本店: 生866 / 半生313 / 焼479 / 冷20
+  本店: 生850 / 半生307 / 焼470 / 冷20
   つくばイオン: 生451 / 半生156 / 焼180 / 冷6
-  メゾン: 生949 / 半生318 / 焼435 / 冷22
+  メゾン: 生776 / 半生260 / 焼356 / 冷18
 
 🏭 工場別の製造割当（新規製造分・イオン分含む）
-  本店工場: 生1092 / 半生391 / 焼569 / 冷23
-  メゾン工場: 生1174 / 半生396 / 焼525 / 冷25
+  本店工場: 生1076 / 半生385 / 焼560 / 冷23
+  メゾン工場: 生1001 / 半生338 / 焼446 / 冷21
   ※イオン分は本店・メゾン工場で半分ずつ
 
 🚚 配送計画（イオンへ 1便構成）
@@ -88,7 +88,7 @@
 🗑 昨日の閉店残が未記録: 本店 ・ つくばイオン ・ メゾン
   → 紙メモを撮って『記録コマンド』を送るだけで反映されます</pre></details>
 <script>
- var D = {"pred": {"labels": ["本店", "イオン", "メゾン"], "values": [127.9, 65.8, 133.7]}, "factory": {"stores": ["本店工場", "メゾン工場"], "cats": [{"label": "生", "color": "#F69D9D", "data": [1092, 1174]}, {"label": "半生", "color": "#E18600", "data": [391, 396]}, {"label": "焼", "color": "#866134", "data": [569, 525]}, {"label": "冷", "color": "#42B6EE", "data": [23, 25]}]}, "cov": {"recorded": 0, "possible": 21, "rate": 0}};
+ var D = {"pred": {"labels": ["本店", "イオン", "メゾン"], "values": [125.4, 65.7, 109.3]}, "factory": {"stores": ["本店工場", "メゾン工場"], "cats": [{"label": "生", "color": "#F69D9D", "data": [1076, 1001]}, {"label": "半生", "color": "#E18600", "data": [385, 338]}, {"label": "焼", "color": "#866134", "data": [560, 446]}, {"label": "冷", "color": "#42B6EE", "data": [23, 21]}]}, "cov": {"recorded": 0, "possible": 21, "rate": 0}};
  var co = {plugins:{legend:{labels:{font:{size:11}}}},maintainAspectRatio:false,scales:{x:{ticks:{font:{size:11}}},y:{ticks:{font:{size:11}}}}};
  // 分析グラフは折りたたみ内にあるため、開いた時に初回だけ生成する（閉じたまま作るとCanvas幅0で崩れるため）
  var _charts = {};
